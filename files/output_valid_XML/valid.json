@@ -1,0 +1,18 @@
+<LinkedHashMap>
+  <persons>
+    <name>Rajarshi</name>
+    <age>25</age>
+  </persons>
+  <persons>
+    <name>John</name>
+    <age>30</age>
+  </persons>
+  <persons>
+    <name>Emily</name>
+    <age>22</age>
+  </persons>
+  <persons>
+    <name>Michael</name>
+    <age>35</age>
+  </persons>
+</LinkedHashMap>

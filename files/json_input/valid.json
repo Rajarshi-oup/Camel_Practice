@@ -1,0 +1,20 @@
+{
+  "persons": [
+    {
+      "name": "Rajarshi",
+      "age": 25
+    },
+    {
+      "name": "John",
+      "age": 30
+    },
+    {
+      "name": "Emily",
+      "age": 22
+    },
+    {
+      "name": "Michael",
+      "age": 35
+    }
+  ]
+}
